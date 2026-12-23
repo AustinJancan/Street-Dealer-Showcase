@@ -28,3 +28,10 @@ Austin Jancan — concept, creative direction, UX, game mechanics, iterative dev
 ---
 
 This repository is a public portfolio showcase, not an open-source release. The game's source code, internal systems, commercial art and audio assets remain separate.
+
+
+## Gameplay screenshot
+
+Neon Tokyo: an in-game view of racing, lighting and the HUD.
+
+<img width="1360" height="765" alt="Street-Dealer-Tokyo-Gameplay(2)" src="https://github.com/user-attachments/assets/2e892dd2-f959-4bc6-9cc7-7d6eac29ea92" />
